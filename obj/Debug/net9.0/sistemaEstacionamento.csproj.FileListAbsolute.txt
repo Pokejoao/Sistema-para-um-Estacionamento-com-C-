@@ -1,0 +1,14 @@
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.GeneratedMSBuildEditorConfig.editorconfig
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.AssemblyInfoInputs.cache
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.AssemblyInfo.cs
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.csproj.CoreCompileInputs.cache
+d:\sistemaEstacionamento\bin\Debug\net9.0\sistemaEstacionamento.exe
+D:\sistemaEstacionamento\bin\Debug\net9.0\sistemaEstacionamento.deps.json
+D:\sistemaEstacionamento\bin\Debug\net9.0\sistemaEstacionamento.runtimeconfig.json
+d:\sistemaEstacionamento\bin\Debug\net9.0\sistemaEstacionamento.dll
+d:\sistemaEstacionamento\bin\Debug\net9.0\sistemaEstacionamento.pdb
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.dll
+d:\sistemaEstacionamento\obj\Debug\net9.0\refint\sistemaEstacionamento.dll
+d:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.pdb
+D:\sistemaEstacionamento\obj\Debug\net9.0\sistemaEstacionamento.genruntimeconfig.cache
+D:\sistemaEstacionamento\obj\Debug\net9.0\ref\sistemaEstacionamento.dll
